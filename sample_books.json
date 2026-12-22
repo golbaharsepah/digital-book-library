@@ -1,0 +1,6 @@
+[
+    {"id": 1, "title": "The Hobbit", "author": "J.R.R. Tolkien", "genre": "Fantasy", "status": "finished"},
+    {"id": 2, "title": "Pride and Prejudice", "author": "Jane Austen", "genre": "Classic", "status": "to-read"},
+    {"id": 3, "title": "A Brief History of Time", "author": "Stephen Hawking", "genre": "Science", "status": "reading"},
+    {"id": 4, "title": "The Little Prince", "author": "Antoine de Saint-Exupery", "genre": "Fiction", "status": "to-read"}
+]
